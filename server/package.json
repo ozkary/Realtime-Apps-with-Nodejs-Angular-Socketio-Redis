@@ -20,7 +20,7 @@
       "redis": "^3.1.1",
       "reflect-metadata": "^0.2.2",
       "socket.io": "4.7.5",
-      "typeorm": "0.3.28"
+      "typeorm": "0.3.29"
    },
    "devDependencies": {
       "@types/node": "^11.9.0",
